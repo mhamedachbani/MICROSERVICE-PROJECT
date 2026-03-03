@@ -1,0 +1,36 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: patient-service
+  config:
+    import: optional:configserver:http://localhost:8888
+  datasource:
+    url: jdbc:h2:file:./data/patientdb
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  h2:
+    console:
+      enabled: true
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
+#resilience4j.circuitbreaker:
+  #instances:
+   # patient-service:
+    #  # Un appel est consid�r� comme lent s'il d�passe 2 secondes
+     # slow-call-duration-threshold: 2s
+      # Le circuit s'ouvre si 50% des appels sont lents
+      #slow-call-rate-threshold: 50
+      # Nombre minimum d'appels avant de calculer les statistiques
+      #minimum-number-of-calls: 3
+      #sliding-window-size: 10
+      #fallback-method: getByIdFallback
