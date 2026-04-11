@@ -1,6 +1,17 @@
-blague
+1. La blague du développeur et de sa femme
+La femme d'un développeur lui dit :
+— « Chéri, va faire les courses. Achète une brique de lait, et s'ils ont des œufs, prends-en dix. »
+Le développeur revient peu après avec... 10 briques de lait.
+Sa femme, furieuse :
+— « Mais pourquoi tu as acheté 10 briques de lait ?! »
+— « Parce qu'ils avaient des œufs. »
 
-changement a 20:28
+2. La blague de Git
+Pourquoi les développeurs n'aiment-ils pas la nature ?
+Parce qu'il y a trop de branches et qu'ils ont peur des conflits.
 
-2 choix
-
+3. La blague de l'IA 
+Un étudiant en Master IA demande à son modèle :
+— « Est-ce que les humains vont un jour être remplacés par les machines ? »
+L'IA répond :
+— « Ne t'inquiète pas pour ça. Contente-toi de finir ton TP de Git, j'ai besoin que le code soit propre pour ma prochaine mise à jour. »
